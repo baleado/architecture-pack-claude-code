@@ -1,0 +1,9 @@
+{
+  "name": "arch-adr",
+  "description": "Write MADR 4 Architecture Decision Records from your codebase (with file evidence) or from a design discussion",
+  "version": "1.0.0",
+  "author": {
+    "name": "Planchest"
+  },
+  "license": "MIT"
+}

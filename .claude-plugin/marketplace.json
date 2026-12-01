@@ -1,0 +1,14 @@
+{
+  "name": "arch-skills",
+  "description": "Architecture skills for Claude Code: decision records (free) and more in the Architecture Pack",
+  "owner": {
+    "name": "Planchest"
+  },
+  "plugins": [
+    {
+      "name": "arch-adr",
+      "source": "./plugins/arch-adr",
+      "description": "Write MADR 4 Architecture Decision Records from your codebase or from a design discussion"
+    }
+  ]
+}
