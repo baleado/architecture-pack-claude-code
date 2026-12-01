@@ -23,7 +23,7 @@ What makes it different from "ask the AI for an ADR":
 
 **Option 1: plugin (recommended).** In Claude Code:
 ```
-/plugin marketplace add baleado/architecture-pack-claude-code
+/plugin marketplace add planchest-dev/architecture-pack-claude-code
 /plugin install arch-adr@arch-skills
 ```
 
@@ -70,7 +70,7 @@ will differ; the method is the same.
 - **arch-arc42**: all 12 arc42 sections filled from your repo, tagged evidence/inferred/question
 - **arch-onboarding**: a verified CLAUDE.md plus an ARCHITECTURE.md for new developers
 
-Full samples, PDF guide, early-access price: **https://anacleto4.gumroad.com/l/architecture-pack**
+Full samples, PDF guide, early-access price: **https://planchest.gumroad.com/l/architecture-pack**
 
 Published by **Planchest**.
 
